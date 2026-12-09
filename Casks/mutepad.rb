@@ -1,6 +1,6 @@
 cask "mutepad" do
-  version "1.1.1"
-  sha256 "150564026a951cd90ae9cc3d6d91bc3b45f178bd265624ddcb2734aa623b5d0d"
+  version "1.1.2"
+  sha256 "cd899eec1f9c0f175719639c259ec26d9daa950276f0eb4a9dad7c905bce72cf"
 
   url "https://github.com/FahrilPratama/mute-pad/releases/download/v#{version}/MutePad.dmg"
   name "MutePad"
